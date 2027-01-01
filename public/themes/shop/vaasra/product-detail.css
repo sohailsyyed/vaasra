@@ -1,0 +1,419 @@
+/* VAASRA Premium Product Detail */
+
+main h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: clamp(28px, 2.5vw, 38px) !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+}
+
+main [data-vaasra-description] {
+    font-size: 15px;
+    line-height: 1.85;
+    color: #625b52;
+}
+
+main [data-vaasra-description] h3 {
+    font-size: 26px;
+    color: #302b25;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+main [data-vaasra-description] li {
+    margin-bottom: 12px;
+    line-height: 1.8;
+}
+
+main .primary-button,
+main .secondary-button {
+    border-radius: 0 !important;
+    min-height: 52px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+main .primary-button {
+    background: #302b25 !important;
+    color: #ffffff !important;
+    border-color: #302b25 !important;
+}
+
+main .icon-compare {
+    display: none !important;
+}
+
+main .vs-selected-colour {
+    color: #827568;
+    font-size: 14px;
+}
+
+main .vs-selected-swatch {
+    outline: 1px solid #302b25;
+    outline-offset: 4px;
+}
+
+main [data-vaasra-description] details {
+    border-bottom: 1px solid #ded8cf;
+    padding: 18px 0;
+}
+
+main [data-vaasra-description] summary {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: #302b25;
+}
+
+main [data-vaasra-description] details > div {
+    padding-top: 15px;
+}
+
+@media (max-width: 767px) {
+    main h1 {
+        font-size: 29px !important;
+    }
+
+    main [data-vaasra-description] {
+        font-size: 14px;
+    }
+}
+
+/* VAASRA Editorial Product Title */
+
+html body main h1,
+html body h1[data-vaasra-title] {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: clamp(30px, 2.6vw, 40px) !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.5px !important;
+    color: #302b25 !important;
+}
+
+.vs-info-section {
+    border-bottom: 1px solid #ded8cf;
+    padding: 20px 0 !important;
+}
+
+.vs-info-section summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    cursor: pointer;
+    font-family: 'Jost', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #302b25;
+}
+
+.vs-info-section summary::-webkit-details-marker {
+    display: none;
+}
+
+.vs-info-section summary::after {
+    content: '+';
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.vs-info-section[open] summary::after {
+    content: '−';
+}
+
+.vs-info-section > div {
+    padding: 18px 0 5px;
+    line-height: 1.85;
+    color: #625b52;
+}
+
+.vs-info-section li {
+    margin-bottom: 12px;
+}
+
+/* VAASRA Product Refinements */
+
+html body h1[data-vaasra-title] {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: clamp(28px, 2.5vw, 36px) !important;
+    line-height: 1.12 !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.4px !important;
+}
+
+main .final-price {
+    font-family: 'Jost', sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 500 !important;
+    color: #302b25;
+}
+
+main .regular-price {
+    font-size: 17px !important;
+    font-weight: 400 !important;
+    color: #948b80;
+    text-decoration: line-through;
+}
+
+main button.primary-button {
+    background: #302b25 !important;
+    color: #ffffff !important;
+    border: 1px solid #302b25 !important;
+    min-height: 54px;
+}
+
+main button.secondary-button {
+    background: transparent !important;
+    color: #302b25 !important;
+    border: 1px solid #302b25 !important;
+    min-height: 54px;
+}
+
+@media (max-width: 767px) {
+    html body h1[data-vaasra-title] {
+        font-size: 30px !important;
+    }
+}
+
+.vs-info-section li strong {
+    font-weight: 600 !important;
+    color: #302b25;
+}
+
+.vs-info-section li {
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 16px;
+}
+
+html body h1[data-vaasra-title] {
+    font-size: clamp(28px, 2.4vw, 36px) !important;
+    line-height: 1.18 !important;
+}
+
+/* VAASRA PREMIUM PRODUCT REFINEMENT */
+
+html body main h1[data-vaasra-title] {
+    font-size: clamp(27px, 2.2vw, 35px) !important;
+    line-height: 1.18 !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.5px;
+}
+
+main .regular-price {
+    font-size: 16px !important;
+    color: #99938b !important;
+    text-decoration: line-through;
+}
+
+main .final-price {
+    font-size: 27px !important;
+    font-weight: 600 !important;
+    color: #302b25 !important;
+}
+
+main [ref="swiperContainer"] img {
+    object-fit: contain !important;
+    border-radius: 2px !important;
+}
+
+main img.cursor-pointer {
+    border-radius: 2px !important;
+}
+
+main .primary-button,
+main .secondary-button {
+    border-radius: 0 !important;
+    min-height: 52px !important;
+    letter-spacing: 1.4px;
+    font-size: 13px !important;
+}
+
+main .vs-info-section {
+    border-bottom: 1px solid #ded9d1;
+    padding: 18px 0;
+}
+
+main .vs-info-section summary {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+main .vs-info-section li {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.vs-discount {
+    color: #496449;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-left: 12px;
+}
+
+
+/* VAASRA GALLERY REFINEMENT */
+
+.vs-gallery {
+    gap: 18px !important;
+    align-items: flex-start !important;
+}
+
+[data-vs-thumbnails] {
+    width: 82px !important;
+    max-height: 560px !important;
+    gap: 10px !important;
+}
+
+[data-vs-thumbnails] button {
+    flex: 0 0 82px !important;
+    width: 82px !important;
+    height: 82px !important;
+}
+
+[data-vs-thumbnails] img {
+    width: 82px !important;
+    height: 82px !important;
+    min-width: 0 !important;
+    object-fit: contain !important;
+    border-radius: 0 !important;
+    background: #faf9f6;
+}
+
+.vs-main-photo {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: contain !important;
+    border-radius: 0 !important;
+}
+
+.vs-colour-name {
+    font-family: Jost, sans-serif;
+    font-size: 15px;
+    color: #71695e;
+}
+
+main h1[data-vaasra-title] {
+    font-size: clamp(26px, 2vw, 34px) !important;
+    line-height: 1.2 !important;
+}
+
+main .regular-price {
+    font-weight: 400 !important;
+}
+
+main .final-price {
+    font-weight: 500 !important;
+}
+
+
+/* VAASRA FINAL PRODUCT REFINEMENT */
+
+main .regular-price {
+    order: 2;
+    font-size: 16px !important;
+    color: #99938b !important;
+}
+
+main .final-price {
+    order: 1;
+    font-size: 28px !important;
+    font-weight: 500 !important;
+}
+
+main .vs-discount {
+    order: 3;
+    color: #496449;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+main button.secondary-button {
+    background: transparent !important;
+    color: #302b25 !important;
+    border: 1px solid #302b25 !important;
+}
+
+main button.secondary-button:hover {
+    background: #f3f0e9 !important;
+}
+
+main .rich-text {
+    max-width: 1050px;
+    margin-inline: auto;
+    font-size: 15px !important;
+    line-height: 1.85 !important;
+}
+
+main .rich-text h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 26px !important;
+    font-weight: 500;
+    margin-top: 28px;
+    margin-bottom: 16px;
+}
+
+main .rich-text li {
+    margin-bottom: 12px;
+}
+
+main .rich-text strong {
+    font-weight: 600;
+    color: #302b25;
+}
+
+
+.vs-premium-details {
+    border-bottom: 1px solid #ded9d1;
+    padding: 0;
+}
+
+.vs-premium-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    list-style: none;
+    padding: 22px 0;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #302b25;
+}
+
+.vs-premium-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.vs-premium-details summary::after {
+    content: '+';
+    font-family: Jost, sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.vs-premium-details[open] summary::after {
+    content: '−';
+}
+
+.vs-details-content {
+    padding: 0 0 24px;
+    font-size: 15px;
+    line-height: 1.85;
+    color: #625d55;
+}
+
+.vs-details-content a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.vs-details-content strong {
+    font-weight: 600;
+    color: #302b25;
+}
+

@@ -1,0 +1,146 @@
+.vs-category-hero {
+    background: #f3f0e7;
+    padding: 38px 24px 48px;
+    text-align: center;
+    color: #302b25;
+}
+
+.vs-category-breadcrumb {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 12px;
+    color: #777166;
+    margin-bottom: 30px;
+}
+
+.vs-category-eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.vs-category-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.vs-category-description {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #716b60;
+}
+
+.vs-category-description .container {
+    padding: 0 !important;
+    margin: 0 auto !important;
+}
+
+.vs-category-listing {
+    padding-top: 12px;
+    padding-bottom: 70px;
+}
+
+.vs-category-layout > .flex-1 {
+    min-width: 0;
+}
+
+.vs-category-grid {
+    align-items: stretch;
+    row-gap: 38px !important;
+}
+
+.vs-category-grid .vs-product-card {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column;
+}
+
+.vs-category-grid .vs-product-card > div:first-child {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: none !important;
+    max-height: none !important;
+}
+
+.vs-category-grid .vs-product-card > div:last-child {
+    flex: 1;
+    max-width: none !important;
+    width: 100%;
+}
+
+.vs-category-grid .vs-product-name {
+    min-height: 48px !important;
+}
+
+.vs-category-listing input[type="checkbox"],
+.vs-category-listing input[type="range"] {
+    accent-color: #302b25;
+}
+
+@media (min-width: 1024px) {
+    .vs-category-layout {
+        gap: 32px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .vs-category-hero {
+        padding: 24px 18px 32px;
+    }
+
+    .vs-category-breadcrumb {
+        margin-bottom: 20px;
+        font-size: 11px;
+    }
+
+    .vs-category-description {
+        font-size: 13px;
+    }
+
+    .vs-category-grid {
+        row-gap: 24px !important;
+    }
+
+    .vs-category-listing {
+        padding-bottom: 35px;
+    }
+}
+
+/* VAASRA category refinements */
+
+.vs-category-grid .vs-product-card {
+    height: auto !important;
+    overflow: visible !important;
+    min-height: 0 !important;
+}
+
+.vs-category-grid .vs-product-card > div:last-child {
+    transform: none !important;
+    margin-top: 0 !important;
+    overflow: visible !important;
+    flex-shrink: 0 !important;
+}
+
+.vs-category-grid .vs-product-actions {
+    position: static !important;
+    transform: none !important;
+    opacity: 1 !important;
+    overflow: visible !important;
+    flex-shrink: 0 !important;
+}
+
+.vs-category-grid .vs-product-actions button {
+    min-height: 44px !important;
+    height: auto !important;
+}
+
+.vs-category-listing {
+    padding-bottom: 40px !important;
+}
+

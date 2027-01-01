@@ -1,0 +1,55 @@
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('./fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('./fonts/jost-latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('./fonts/jost-latin-500-normal.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+body, button, input, select, textarea {
+    font-family: 'Jost', sans-serif !important;
+}
+
+body {
+    color: #302b25;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-dmserif {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+}
+
+main h1 {
+    font-size: clamp(30px, 2.8vw, 42px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.5px;
+}
+
+main h2 {
+    letter-spacing: -0.3px;
+}
+
+main .rich-text {
+    font-family: 'Jost', sans-serif !important;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+}
+
+button {
+    letter-spacing: 0.4px;
+}

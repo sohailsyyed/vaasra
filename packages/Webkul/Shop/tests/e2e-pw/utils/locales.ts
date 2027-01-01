@@ -1,0 +1,257 @@
+import { expect } from "../setup";
+import type { Page } from "@playwright/test";
+import {
+    DEFAULT_CHANNEL_EDIT_PATH,
+    csrfHeaders,
+    isOfferedOnDefaultChannel,
+    listGridRecords,
+    setOfferedOnDefaultChannel,
+    submitAdminForm,
+} from "./admin-requests";
+
+const ROOT_CATEGORY_ID = "1";
+
+const CATEGORY_CREATE_PATH = "admin/catalog/categories/create";
+
+export interface CategoryName {
+    name: string;
+    slug: string;
+}
+
+export interface OfferedLocale {
+    id: string;
+    created: boolean;
+    wasOffered: boolean;
+}
+
+async function setLocaleOfferedOnDefaultChannel(
+    adminPage: Page,
+    localeId: string,
+    offered: boolean,
+): Promise<void> {
+    await setOfferedOnDefaultChannel(adminPage, `locales_${localeId}`, offered);
+}
+
+async function findLocaleId(
+    adminPage: Page,
+    code: string,
+): Promise<string | null> {
+    const records = await listGridRecords<{ id: number; code: string }>(
+        adminPage,
+        "admin/settings/locales",
+        { "filters[code][]": code },
+    );
+
+    const record = records.find((locale) => locale.code === code);
+
+    return record ? String(record.id) : null;
+}
+
+async function isLocaleOfferedOnDefaultChannel(
+    adminPage: Page,
+    localeId: string,
+): Promise<boolean> {
+    return isOfferedOnDefaultChannel(adminPage, `locales_${localeId}`);
+}
+
+async function categorySettings(
+    adminPage: Page,
+    filterableAttributes: string[] = ["Price"],
+): Promise<[string, string][]> {
+    await adminPage.goto(CATEGORY_CREATE_PATH);
+
+    const attributeIds: [string, string][] = [];
+
+    for (const attribute of filterableAttributes) {
+        const id = (await adminPage
+            .locator(`input[name="attributes[]"][id="${attribute}"]`)
+            .getAttribute("value")) as string;
+
+        attributeIds.push(["attributes[]", id]);
+    }
+
+    return [
+        ["parent_id", ROOT_CATEGORY_ID],
+        ["position", "0"],
+        ["display_mode", "products_only"],
+        ["status", "1"],
+        ...attributeIds,
+    ];
+}
+
+export async function createLocale(
+    adminPage: Page,
+    code: string,
+    name: string,
+): Promise<string> {
+    await adminPage.goto(DEFAULT_CHANNEL_EDIT_PATH);
+
+    const created = await adminPage.request.post(
+        "admin/settings/locales/create",
+        {
+            headers: {
+                Accept: "application/json",
+                ...(await csrfHeaders(adminPage)),
+            },
+            form: { code, name, direction: "ltr" },
+        },
+    );
+
+    expect(
+        created.ok(),
+        `Creating locale ${code} answered ${created.status()}`,
+    ).toBeTruthy();
+
+    await adminPage.goto(DEFAULT_CHANNEL_EDIT_PATH);
+
+    const forId = await adminPage
+        .locator('label[for^="locales_"]')
+        .filter({ hasText: name })
+        .getAttribute("for");
+
+    return (forId as string).replace("locales_", "");
+}
+
+export async function offerLocaleOnDefaultChannel(
+    adminPage: Page,
+    localeId: string,
+): Promise<void> {
+    await setLocaleOfferedOnDefaultChannel(adminPage, localeId, true);
+}
+
+export async function offerLocaleCodeOnDefaultChannel(
+    adminPage: Page,
+    code: string,
+    name: string,
+): Promise<OfferedLocale> {
+    const existingId = await findLocaleId(adminPage, code);
+
+    const locale: OfferedLocale = existingId
+        ? {
+              id: existingId,
+              created: false,
+              wasOffered: await isLocaleOfferedOnDefaultChannel(
+                  adminPage,
+                  existingId,
+              ),
+          }
+        : {
+              id: await createLocale(adminPage, code, name),
+              created: true,
+              wasOffered: false,
+          };
+
+    await offerLocaleOnDefaultChannel(adminPage, locale.id);
+
+    return locale;
+}
+
+export async function restoreOfferedLocale(
+    adminPage: Page,
+    locale: OfferedLocale,
+): Promise<void> {
+    if (locale.created) {
+        await deleteLocale(adminPage, locale.id);
+
+        return;
+    }
+
+    await setLocaleOfferedOnDefaultChannel(
+        adminPage,
+        locale.id,
+        locale.wasOffered,
+    );
+}
+
+export async function deleteLocale(
+    adminPage: Page,
+    localeId: string,
+): Promise<void> {
+    await setLocaleOfferedOnDefaultChannel(adminPage, localeId, false);
+
+    const deleted = await adminPage.request.delete(
+        `admin/settings/locales/edit/${localeId}`,
+        {
+            headers: {
+                Accept: "application/json",
+                ...(await csrfHeaders(adminPage)),
+            },
+        },
+    );
+
+    expect(
+        deleted.ok(),
+        `Deleting locale ${localeId} answered ${deleted.status()}`,
+    ).toBeTruthy();
+}
+
+export async function createCategory(
+    adminPage: Page,
+    name: CategoryName,
+    filterableAttributes?: string[],
+): Promise<string> {
+    const created = await submitAdminForm(adminPage, CATEGORY_CREATE_PATH, [
+        ["locale", "all"],
+        ["name", name.name],
+        ["slug", name.slug],
+        ...(await categorySettings(adminPage, filterableAttributes)),
+    ]);
+
+    expect(created, "The category was not created").not.toContain("/create");
+
+    const search = await adminPage.request.get(
+        "admin/catalog/categories/search",
+        {
+            params: { query: name.name },
+        },
+    );
+
+    return String((await search.json()).data[0].id);
+}
+
+export async function createCategoryNamedInTwoLocales(
+    adminPage: Page,
+    defaultName: CategoryName,
+    localeCode: string,
+    translatedName: CategoryName,
+): Promise<string> {
+    const categoryId = await createCategory(adminPage, defaultName);
+
+    const translated = await submitAdminForm(
+        adminPage,
+        `admin/catalog/categories/edit/${categoryId}`,
+        [
+            ["_method", "PUT"],
+            ["locale", localeCode],
+            [`${localeCode}[name]`, translatedName.name],
+            [`${localeCode}[slug]`, translatedName.slug],
+            ...(await categorySettings(adminPage)),
+        ],
+    );
+
+    expect(translated, "The category translation was not saved").not.toContain(
+        "/edit/",
+    );
+
+    return categoryId;
+}
+
+export async function deleteCategory(
+    adminPage: Page,
+    categoryId: string,
+): Promise<void> {
+    const deleted = await adminPage.request.delete(
+        `admin/catalog/categories/edit/${categoryId}`,
+        {
+            headers: {
+                Accept: "application/json",
+                ...(await csrfHeaders(adminPage)),
+            },
+        },
+    );
+
+    expect(
+        deleted.ok(),
+        `Deleting category ${categoryId} answered ${deleted.status()}`,
+    ).toBeTruthy();
+}

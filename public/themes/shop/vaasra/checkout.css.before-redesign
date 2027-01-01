@@ -1,0 +1,57 @@
+.vs-checkout-primary,
+.vs-checkout-secondary {
+    font-family: 'Jost', sans-serif !important;
+    border-radius: 3px !important;
+    min-height: 46px;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color .2s, color .2s;
+}
+
+.vs-checkout-primary {
+    background: #292720 !important;
+    color: #fff !important;
+    border: 1px solid #292720 !important;
+}
+
+.vs-checkout-primary:hover:not(:disabled) {
+    background: #49453c !important;
+}
+
+.vs-checkout-secondary {
+    background: #fff !important;
+    color: #292720 !important;
+    border: 1px solid #bdb5a7 !important;
+}
+
+.vs-checkout-secondary:hover:not(:disabled) {
+    background: #f4f0e9 !important;
+}
+
+.vs-checkout-primary:disabled,
+.vs-checkout-secondary:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.vs-checkout-summary {
+    background: #f8f5ef;
+    border: 1px solid #e5dfd5;
+    padding: 28px;
+    border-radius: 3px;
+}
+
+.vs-checkout-summary h1,
+.vs-checkout-summary h2 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 30px !important;
+    font-weight: 500 !important;
+}
+
+@media (max-width: 767px) {
+    .vs-checkout-summary {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,118 @@
+html, body, #app, #main {
+    background: #ffffff !important;
+}
+
+.vs-confirmation {
+    min-height: 90vh;
+    padding: 35px 20px 40px;
+    text-align: center;
+    color: #292821;
+    font-family: 'Jost', sans-serif;
+}
+
+.vs-confirmation-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+
+.vs-confirmation-logo img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.vs-confirmation-card {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 45px 38px;
+    border: 1px solid #ded8ce;
+    background: #ffffff;
+}
+
+.vs-confirmation-symbol {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 24px;
+    padding: 12px;
+    border-radius: 50%;
+    background: #f6f2eb;
+    color: #625c53;
+}
+
+.vs-confirmation-symbol svg {
+    width: 100%;
+    height: 100%;
+}
+
+.vs-confirmation h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.vs-confirmation-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.vs-confirmation-detail {
+    color: #756b5f;
+}
+
+.vs-confirmation-button {
+    display: block;
+    margin-top: 28px;
+    padding: 14px 20px;
+    background: #292821;
+    color: #ffffff !important;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.vs-confirmation-button:hover {
+    background: #49433c;
+}
+
+.vs-confirmation-home {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #625c53;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.vs-confirmation-footer {
+    margin-top: 35px;
+    color: #756b5f;
+}
+
+.vs-confirmation-footer p {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.vs-confirmation-footer small {
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .vs-confirmation-card {
+        padding: 32px 22px;
+    }
+
+    .vs-confirmation h1 {
+        font-size: 32px;
+    }
+
+    .vs-confirmation-logo img {
+        width: 150px;
+    }
+}

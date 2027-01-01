@@ -1,0 +1,149 @@
+.vs-product-carousel {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 64px auto !important;
+    padding: 0 40px !important;
+}
+
+.vs-product-carousel h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: #302e29;
+}
+
+.vs-carousel-track {
+    gap: 24px !important;
+}
+
+.vs-carousel-track > * {
+    flex: 0 0 calc((100% - 72px) / 4) !important;
+    min-width: 0 !important;
+}
+
+.vs-product-card {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff;
+    min-width: 0 !important;
+}
+
+.vs-product-image {
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1;
+    background: #faf9f6;
+    border-radius: 0 !important;
+}
+
+.vs-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
+
+.vs-product-image a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.vs-product-image p.bg-navyBlue {
+    background: #eae6dc !important;
+    color: #514b40 !important;
+    border-radius: 0 !important;
+    padding: 5px 10px !important;
+    font-size: 10px !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.vs-product-info {
+    transform: none !important;
+    margin: 0 !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    padding: 16px 2px !important;
+    gap: 9px !important;
+    white-space: normal !important;
+}
+
+.vs-product-name {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #302e29;
+    min-height: 45px;
+    max-width: none !important;
+}
+
+.vs-product-price {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    color: #302e29;
+}
+
+.vs-product-actions {
+    opacity: 1 !important;
+    margin-top: 5px;
+}
+
+.vs-product-actions button {
+    border: 1px solid #403d35 !important;
+    border-radius: 0 !important;
+    color: #403d35 !important;
+    background: transparent !important;
+    font-size: 12px !important;
+    letter-spacing: .5px;
+    min-height: 40px;
+}
+
+.vs-product-actions button:hover:not(:disabled) {
+    background: #403d35 !important;
+    color: #fff !important;
+}
+
+.vs-product-carousel > a.secondary-button {
+    border-radius: 0 !important;
+    border-color: #403d35 !important;
+    color: #403d35 !important;
+}
+
+@media (max-width: 1024px) {
+    .vs-carousel-track > * {
+        flex-basis: calc((100% - 48px) / 3) !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .vs-product-carousel {
+        padding: 0 16px !important;
+        margin: 36px auto !important;
+    }
+
+    .vs-product-carousel h2 {
+        font-size: 25px;
+    }
+
+    .vs-carousel-track {
+        gap: 14px !important;
+    }
+
+    .vs-carousel-track > * {
+        flex-basis: calc((100% - 14px) / 2) !important;
+    }
+
+    .vs-product-name {
+        font-size: 13px !important;
+        min-height: 40px;
+    }
+
+    .vs-product-price {
+        font-size: 14px !important;
+    }
+
+    .vs-product-actions {
+        display: flex !important;
+    }
+}

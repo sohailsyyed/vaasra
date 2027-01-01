@@ -1,0 +1,150 @@
+.vaasra-desktop-header {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+    width: 100%;
+    background: #fff;
+    color: #302B25;
+    border-bottom: 1px solid #e8e1d6;
+}
+
+.vaasra-announcement {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background: #302B25;
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.vaasra-header-left,
+.vaasra-header-right {
+    display: contents;
+}
+
+.vaasra-brand {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 10px;
+}
+
+.vaasra-brand img {
+    width: 190px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+}
+
+.vaasra-search {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: center;
+    margin-left: 35px;
+    width: min(260px, 80%);
+}
+
+.vaasra-search input {
+    background: #f6f2eb;
+    border-radius: 0;
+    font-size: 12px;
+}
+
+.vaasra-header-actions {
+    grid-column: 3;
+    grid-row: 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 28px;
+    padding-right: 35px;
+}
+
+.vaasra-navigation {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #eee9e1;
+    position: relative;
+}
+
+.vaasra-navigation a {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #302B25;
+}
+
+.vaasra-navigation .group {
+    height: 52px;
+    border-bottom-width: 2px;
+}
+
+.vaasra-navigation .group:hover {
+    border-bottom-color: #a99a83;
+}
+
+.vaasra-navigation [data-mega-menu-dropdown] {
+    top: 100%;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #eee9e1;
+    box-shadow: 0 12px 30px rgba(48,43,37,.08);
+    z-index: 40;
+}
+
+.vaasra-navigation [data-mega-menu-dropdown] a {
+    font-size: 13px;
+    letter-spacing: .2px;
+    color: #302B25;
+}
+
+.vaasra-navigation [data-mega-menu-dropdown] a:hover {
+    color: #8a765a;
+}
+
+/* VAASRA customer account dropdown */
+
+#app .vs-account-signin,
+#app .vs-account-signup {
+    font-family: 'Jost', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    border-radius: 3px !important;
+    padding: 12px 18px !important;
+    min-height: 44px;
+    white-space: nowrap;
+    transition: background .2s ease;
+}
+
+#app .vs-account-signin {
+    background: #292821 !important;
+    border: 1px solid #292821 !important;
+    color: #FFFFFF !important;
+}
+
+#app .vs-account-signup {
+    background: #FFFFFF !important;
+    border: 1px solid #292821 !important;
+    color: #292821 !important;
+}
+
+#app .vs-account-signin:hover {
+    background: #514B43 !important;
+}
+
+#app .vs-account-signup:hover,
+#app .vs-account-dropdown-link:hover {
+    background: #F6F2EB !important;
+}
+
+#app .vs-account-dropdown-link {
+    font-family: 'Jost', sans-serif !important;
+    font-size: 15px !important;
+    color: #292821 !important;
+    transition: background .2s ease;
+}

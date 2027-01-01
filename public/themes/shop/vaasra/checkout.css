@@ -1,0 +1,129 @@
+.vs-checkout-primary,
+.vs-checkout-secondary {
+    font-family: 'Jost', sans-serif !important;
+    border-radius: 3px !important;
+    min-height: 46px;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color .2s, color .2s;
+}
+
+.vs-checkout-primary {
+    background: #292720 !important;
+    color: #fff !important;
+    border: 1px solid #292720 !important;
+}
+
+.vs-checkout-primary:hover:not(:disabled) {
+    background: #49453c !important;
+}
+
+.vs-checkout-secondary {
+    background: #fff !important;
+    color: #292720 !important;
+    border: 1px solid #bdb5a7 !important;
+}
+
+.vs-checkout-secondary:hover:not(:disabled) {
+    background: #f4f0e9 !important;
+}
+
+.vs-checkout-primary:disabled,
+.vs-checkout-secondary:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.vs-checkout-summary {
+    background: #f8f5ef;
+    border: 1px solid #e5dfd5;
+    padding: 28px;
+    border-radius: 3px;
+}
+
+.vs-checkout-summary h1,
+.vs-checkout-summary h2 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 30px !important;
+    font-weight: 500 !important;
+}
+
+@media (max-width: 767px) {
+    .vs-checkout-summary {
+        padding: 18px;
+    }
+}
+
+/* VAASRA checkout refinement */
+
+.vs-cart-photo,
+.vs-cart-photo img {
+    width: 110px !important;
+    height: 110px !important;
+    max-width: 110px !important;
+    max-height: 110px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    border-radius: 2px !important;
+    background: #fff !important;
+    flex-shrink: 0 !important;
+}
+
+.vs-mini-header {
+    flex-shrink: 0 !important;
+    border-bottom: 1px solid #e5e1d9;
+}
+
+.vs-mini-header > div > p {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: 32px !important;
+    font-weight: 500 !important;
+}
+
+.vs-mini-content {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overscroll-behavior: contain;
+}
+
+.vs-mini-items {
+    margin-top: 18px !important;
+    padding-bottom: 18px !important;
+    gap: 18px !important;
+}
+
+.vs-mini-items > div {
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e5e1d9;
+}
+
+.vs-mini-footer {
+    flex-shrink: 0 !important;
+}
+
+.vs-shipping-note {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #777267;
+    padding: 14px 0;
+    border-bottom: 1px solid #dedbd3;
+}
+
+.vs-cart-link {
+    color: #57534b !important;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 767px) {
+    .vs-cart-photo,
+    .vs-cart-photo img {
+        width: 80px !important;
+        height: 80px !important;
+        max-width: 80px !important;
+        max-height: 80px !important;
+    }
+}

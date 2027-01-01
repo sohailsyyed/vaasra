@@ -1,0 +1,252 @@
+body {
+    background: #F6F2EB !important;
+    color: #292821 !important;
+    font-family: "Jost", sans-serif !important;
+}
+
+h1, h2 {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-weight: 500 !important;
+    color: #292821 !important;
+}
+
+h1 {
+    font-size: 42px !important;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+#app .primary-button {
+    background: #292821 !important;
+    border: 1px solid #292821 !important;
+    color: #FFFFFF !important;
+    border-radius: 3px !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 50px;
+    font-family: "Jost", sans-serif !important;
+    letter-spacing: 1px;
+}
+
+#app .primary-button:hover {
+    background: #49443C !important;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]) {
+    background: #FFFFFF !important;
+    border: 1px solid #D8D0C4 !important;
+    border-radius: 3px !important;
+    min-height: 48px;
+}
+
+input:focus {
+    border-color: #756B5F !important;
+    outline-color: #756B5F !important;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #FFFFFF inset !important;
+    -webkit-text-fill-color: #292821 !important;
+}
+
+a {
+    color: #514B43;
+}
+
+.vs-auth-copyright {
+    text-align: center;
+    color: #756B5F;
+    font-size: 12px;
+    padding: 24px 16px;
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 32px !important;
+    }
+
+    input {
+        font-size: 16px !important;
+    }
+
+    .vs-auth-copyright {
+        font-size: 11px;
+    }
+}
+
+/* VAASRA compact authentication layout */
+
+#app {
+    background: #F6F2EB !important;
+}
+
+#app div:has(> h1):has(form),
+#app div:has(> h2):has(form) {
+    width: calc(100% - 32px) !important;
+    max-width: 480px !important;
+    margin: 24px auto !important;
+    padding: 36px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #DED8CE !important;
+    border-radius: 4px !important;
+    box-sizing: border-box;
+}
+
+#app h1,
+#app h2 {
+    font-size: 34px !important;
+    line-height: 1.15 !important;
+}
+
+#app h1 + p,
+#app h2 + p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    margin-top: 10px !important;
+}
+
+#app form {
+    margin-top: 24px !important;
+}
+
+#app form input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]) {
+    min-height: 46px !important;
+    font-size: 14px !important;
+}
+
+#app .primary-button {
+    min-height: 46px !important;
+    padding: 12px 20px !important;
+    font-size: 14px !important;
+}
+
+.vs-auth-copyright {
+    padding: 16px !important;
+}
+
+@media (max-width: 767px) {
+    #app div:has(> h1):has(form),
+    #app div:has(> h2):has(form) {
+        padding: 24px !important;
+        margin: 16px auto !important;
+    }
+
+    #app h1,
+    #app h2 {
+        font-size: 30px !important;
+    }
+
+    #app form input:not([type="hidden"]) {
+        font-size: 16px !important;
+    }
+}
+
+/* VAASRA compact authentication layout */
+
+#app {
+    background: #F6F2EB !important;
+}
+
+#app div:has(> h1):has(form),
+#app div:has(> h2):has(form) {
+    width: calc(100% - 32px) !important;
+    max-width: 480px !important;
+    margin: 24px auto !important;
+    padding: 36px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #DED8CE !important;
+    border-radius: 4px !important;
+    box-sizing: border-box;
+}
+
+#app h1,
+#app h2 {
+    font-size: 34px !important;
+    line-height: 1.15 !important;
+}
+
+#app h1 + p,
+#app h2 + p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    margin-top: 10px !important;
+}
+
+#app form {
+    margin-top: 24px !important;
+}
+
+#app form input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]) {
+    min-height: 46px !important;
+    font-size: 14px !important;
+}
+
+#app .primary-button {
+    min-height: 46px !important;
+    padding: 12px 20px !important;
+    font-size: 14px !important;
+}
+
+.vs-auth-copyright {
+    padding: 16px !important;
+}
+
+@media (max-width: 767px) {
+    #app div:has(> h1):has(form),
+    #app div:has(> h2):has(form) {
+        padding: 24px !important;
+        margin: 16px auto !important;
+    }
+
+    #app h1,
+    #app h2 {
+        font-size: 30px !important;
+    }
+
+    #app form input:not([type="hidden"]) {
+        font-size: 16px !important;
+    }
+}
+
+/* Authentication logo clipping fix */
+#app a:has(> img) {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    height: auto !important;
+    overflow: visible !important;
+    padding-top: 24px !important;
+    padding-bottom: 12px !important;
+}
+
+#app a > img {
+    width: 150px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    flex-shrink: 0;
+}
+
+/* VAASRA authentication background fix */
+html,
+body,
+#app,
+#app #main {
+    background: #FFFFFF !important;
+}
+
+body,
+#app,
+#app #main {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+#app #main {
+    display: flow-root;
+    min-height: 100vh;
+}
+

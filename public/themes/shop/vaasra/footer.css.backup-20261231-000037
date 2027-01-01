@@ -1,0 +1,170 @@
+
+.vs-footer {
+    background: #f4f0e8;
+    color: #302b25;
+    margin-top: 70px;
+}
+
+.vs-newsletter {
+    text-align: center;
+    padding: 65px 24px;
+    border-bottom: 1px solid #dcd4c8;
+}
+
+.vs-footer-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #786f63;
+}
+
+.vs-newsletter h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 400;
+    margin: 18px 0;
+}
+
+.vs-newsletter p {
+    color: #786f63;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.vs-newsletter-form {
+    max-width: 520px;
+    margin: 28px auto 0;
+}
+
+.vs-newsletter-input {
+    display: flex;
+    width: 100%;
+}
+
+.vs-newsletter-input input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #c9c0b3;
+    border-radius: 0;
+    background: transparent;
+    font-size: 13px;
+}
+
+.vs-newsletter-input button {
+    background: #302b25;
+    color: white;
+    padding: 16px 24px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.vs-newsletter-input button:hover {
+    background: #5a5044;
+}
+
+.vs-footer-grid {
+    max-width: 1600px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 48px;
+    padding: 65px 5%;
+}
+
+.vs-footer-grid h3 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.vs-footer-grid a {
+    display: block;
+    font-size: 13px;
+    color: #62594e;
+    margin-bottom: 14px;
+    overflow-wrap: anywhere;
+}
+
+.vs-footer-grid a:hover {
+    color: #302b25;
+    text-decoration: underline;
+}
+
+.vs-footer-grid p {
+    font-size: 13px;
+    color: #786f63;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.vs-footer-logo {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 7px;
+    color: #302b25;
+}
+
+.vs-footer-sublogo {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin: 5px 0 20px;
+}
+
+.vs-footer-socials {
+    display: flex;
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.vs-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #dcd4c8;
+    padding: 22px 5%;
+    font-size: 11px;
+    color: #786f63;
+}
+
+@media (max-width: 1000px) {
+    .vs-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .vs-footer {
+        margin-top: 40px;
+    }
+
+    .vs-newsletter {
+        padding: 40px 20px;
+    }
+
+    .vs-footer-grid {
+        padding: 40px 20px;
+        gap: 28px;
+    }
+
+    .vs-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .vs-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .vs-newsletter-input button {
+        padding: 12px;
+    }
+}
+

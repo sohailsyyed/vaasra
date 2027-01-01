@@ -1,0 +1,148 @@
+.vs-account {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 40px 70px;
+    color: #292821;
+    font-family: 'Jost', sans-serif;
+}
+
+.vs-account h1,
+.vs-account h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+}
+
+.vs-account h1 {
+    font-size: 36px !important;
+}
+
+.vs-account .panel-side {
+    min-width: 260px !important;
+    max-width: 290px !important;
+    gap: 24px !important;
+    overflow: visible !important;
+}
+
+.vs-account .panel-side > div:first-child {
+    background: #F6F2EB;
+    border: 1px solid #DDD6CA;
+    border-radius: 3px;
+    padding: 20px;
+}
+
+.vs-account .panel-side a {
+    color: #292821;
+    text-decoration: none;
+}
+
+.vs-account .panel-side a > div {
+    padding: 16px 18px !important;
+    transition: background .2s ease;
+}
+
+.vs-account .panel-side a p {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+
+.vs-account .panel-side a > div:hover,
+.vs-account .panel-side .bg-zinc-100 {
+    background: #F6F2EB !important;
+}
+
+.vs-account .primary-button {
+    background: #292821 !important;
+    color: white !important;
+    border: 1px solid #292821 !important;
+    border-radius: 3px !important;
+}
+
+.vs-account .secondary-button {
+    background: white !important;
+    color: #292821 !important;
+    border: 1px solid #292821 !important;
+    border-radius: 3px !important;
+}
+
+.vs-account input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+.vs-account select,
+.vs-account textarea {
+    border-color: #D8D0C4 !important;
+    border-radius: 3px !important;
+}
+
+@media (max-width: 767px) {
+    .vs-account {
+        padding: 20px 16px 40px;
+    }
+
+    .vs-account .panel-side {
+        min-width: 0 !important;
+        max-width: 100% !important;
+        width: 100%;
+    }
+
+    .vs-account h1 {
+        font-size: 30px !important;
+    }
+}
+
+/* VAASRA account refinements */
+
+.vs-account .panel-side {
+    width: 310px;
+    min-width: 310px !important;
+    max-width: 310px !important;
+}
+
+.vs-account .panel-side > div:first-child {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+}
+
+.vs-account .panel-side img {
+    width: 44px;
+    height: 44px;
+}
+
+.vs-account-email {
+    font-size: 13px !important;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    margin-top: 5px;
+}
+
+.vs-account .panel-side a p {
+    font-size: 14px !important;
+    gap: 10px !important;
+}
+
+.vs-account h2 {
+    font-size: 30px !important;
+}
+
+.vs-delete-profile {
+    display: inline-block;
+    border: 1px solid #CBB8B2;
+    color: #8A4940;
+    background: transparent;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.vs-delete-profile:hover {
+    background: #FAF4F2;
+}
+
+@media (max-width: 767px) {
+    .vs-account .panel-side {
+        width: 100%;
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .vs-account h2 {
+        font-size: 25px !important;
+    }
+}
